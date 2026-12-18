@@ -38,7 +38,7 @@
       "icon": "IA",
       "size_bytes": 618,
       "asset": "ai-assistant.ind",
-      "download": "https://github.com/ItsFernando23/indofano-apps/releases/download/v1.0.0/ai-assistant.ind",
+      "download": "https://raw.githubusercontent.com/ItsFernando23/indofano-apps/main/ai-assistant.ind",
       "capabilities": []
     }
   ]
