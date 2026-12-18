@@ -27,6 +27,19 @@
       "asset": "calculator.ind",
       "download": "https://github.com/ItsFernando23/indofano-apps/releases/download/v1.0.0/calculator.ind",
       "capabilities": []
+    },
+    {
+      "id": "com.indofano.ai-assistant",
+      "name": "Asistente IA",
+      "version": "1.0.0",
+      "description": "Asistente Gemini de solo lectura para sensores del PLC",
+      "publisher": "Indofano",
+      "published": "2026-12-17",
+      "icon": "IA",
+      "size_bytes": 618,
+      "asset": "ai-assistant.ind",
+      "download": "https://github.com/ItsFernando23/indofano-apps/releases/download/v1.0.0/ai-assistant.ind",
+      "capabilities": []
     }
   ]
 }
